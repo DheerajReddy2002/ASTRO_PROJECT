@@ -1,0 +1,23 @@
+/* navbar.css - small visual tweaks for the navbar */
+
+.custom-navbar, .navbar {
+  z-index: 9999;
+}
+
+/* make the navbar slightly translucent so background shows through */
+.navbar.bg-dark {
+  background: linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.5));
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+/* brand and links color */
+.navbar .navbar-brand {
+  color: #e6fff8;
+  font-weight: 700;
+}
+.navbar .nav-link {
+  color: #e6f9ff;
+}
+.navbar .nav-link:hover {
+  color: #ffffff;
+}

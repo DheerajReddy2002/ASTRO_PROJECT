@@ -1,0 +1,14 @@
+ammu:
+
+1. complete the kshetra.html(last)
+2. understand proj structure & navbar and css files
+3. fix the url redirects issue
+4. Mobile, Tab Screens Compatibility
+4. amudhru design(add sliding_images)
+
+dheeru:
+
+1. simplify navbar.html js call across html files 
+2. add footer across pages
+3. restyle navbar
+4. radharjun design

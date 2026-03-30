@@ -1,0 +1,16 @@
+ISSUES, SOLUTIONS & FIXES:
+
+redirects issue:
+Because of that difference, a relative path can get appended to the current URL (creating current/path/amudhru/amudhru.html), while a root‑relative path always points to the same location on the server (http://host/amudhru/amudhru.html).
+
+How the browser resolves paths (practical rules)
+Relative path without ./ or ../
+amudhru/amudhru.html from http://host/ → http://host/amudhru/amudhru.html
+&
+amudhru/amudhru.html from http://host/radharjun/ → http://host/radharjun/amudhru/amudhru.html (appends to current folder)
+
+Parent relative (..)
+../navbar/navbar.html from http://host/childs/radharjun/radharjun.html → http://host/childs/navbar/navbar.html
+
+Root‑relative (leading slash)
+/amudhru/amudhru.html from anywhere → http://host/amudhru/amudhru.html (always same)

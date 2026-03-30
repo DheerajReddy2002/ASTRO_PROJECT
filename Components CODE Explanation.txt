@@ -1,0 +1,19 @@
+COMPONENTS CODE EXPLANATION:
+
+NAVBAR:
+
+js
+fetch('navbar/navbar.html')
+  .then(res => res.text())
+  .then(html => document.getElementById('site-navbar').innerHTML = html);
+fetch('navbar/navbar.html')  
+Starts an HTTP request for the file navbar/navbar.html. It returns a Promise that resolves to a Response object when the network request completes.
+
+res in the second line  
+res is the Response object returned by fetch. It represents the HTTP response (status code, headers, and body stream). It is not the HTML text itself.
+
+res.text()  
+This is a method on the Response object that reads the response body and returns a Promise that resolves to the body as a string (the HTML text). Because it returns a Promise, you must return it (or chain it) so the next .then receives the string.
+
+Third line html => ...  
+The html parameter is the string produced by res.text() — the actual HTML markup from navbar.html. The code sets that string as innerHTML of the #site-navbar element, which inserts the navbar markup into the page DOM.
